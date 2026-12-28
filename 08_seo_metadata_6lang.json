@@ -1,0 +1,117 @@
+{
+  "cluster_id": "Syn1_0008_虚劳__累及肾_N1427",
+  "domain": "Syndrome",
+  "sample_size_N": 1427,
+  "supported_languages": [
+    "zh-CN",
+    "zh-TW",
+    "en",
+    "ja",
+    "fr",
+    "es"
+  ],
+  "locales": {
+    "zh-CN": {
+      "seo_title": "虚劳累及肾1427例证候辨治规律横向统计综述与配伍分析",
+      "seo_description": "本数据集基于1427例虚劳累及肾证候文献计量分析，揭示核心症状以神疲乏力少气懒言（11.2%）、腰膝酸软冷痛（7.4%）为主；高频方剂为独活寄生汤（26.1%）、蠲痹汤（9.7%）；熟地黄（54.7%）、当归（52.7%）、黄芪（41.6%）为核心药材；传变靶点多见脾肾阳虚证（7.4%）。为中医肾病证候客观化与精准用药提供循证依据。",
+      "seo_keywords": [
+        "虚劳累及肾",
+        "证候演化网络",
+        "1427例计量学",
+        "独活寄生汤配伍",
+        "熟地黄当归黄芪",
+        "脾肾阳虚传变",
+        "中医肾病循证",
+        "证候横向统计综述"
+      ],
+      "paper_title": "基于中医证候演化网络与计量学的虚劳—累及肾类1427个证候辨治规律横向统计综述",
+      "summary": "本研究构建虚劳累及肾证候演化网络，对1427例证候记录进行多维正交分组与计量学分析。结果显示：核心症状以神疲乏力少气懒言（11.2%）、腰膝酸软冷痛（7.4%）为主，呈现肾精亏虚、气血两虚的基本病机；高频方剂独活寄生汤（26.1%）、蠲痹汤（9.7%）、黄芪桂枝五物汤与右归丸（各7.3%）体现补肾填精、益气养血、温阳通痹的治法格局；熟地黄（54.7%）、当归（52.7%）、黄芪（41.6%）、杜仲（39.5%）构成核心药对网络。传变靶点集中于脾肾阳虚证（7.4%）、气阴两虚证（7.3%）与肝肾阴虚虚风内动证（7.0%），提示虚劳及肾易向脾肾同病、阴阳互损演化。针灸取穴以肾俞、足三里、关元为核心。本数据集为虚劳肾证候的客观辨识与精准干预提供循证支撑。",
+      "methodology_note": "采用多维正交分组策略，按病证大类×累及脏腑维度切分1427例证候样本；运用频次统计、构成比计量与证候演化网络算法，量化症状、方剂、药材、传变靶点及针灸取穴的分布规律；通过共现分析与核心节点识别，揭示虚劳及肾的辨治核心路径与配伍规律。"
+    },
+    "zh-TW": {
+      "seo_title": "虛勞累及腎1427例證候辨治規律橫向統計綜述與配伍分析",
+      "seo_description": "本資料集基於1427例虛勞累及腎證候文獻計量分析，揭示核心症狀以神疲乏力少氣懶言（11.2%）、腰膝痠軟冷痛（7.4%）為主；高頻方劑為獨活寄生湯（26.1%）、蠲痺湯（9.7%）；熟地黃（54.7%）、當歸（52.7%）、黃芪（41.6%）為核心藥材；傳變靶點多見脾腎陽虛證（7.4%）。為中醫腎病證候客觀化與精準用藥提供循證依據。",
+      "seo_keywords": [
+        "虛勞累及腎",
+        "證候演化網路",
+        "1427例計量學",
+        "獨活寄生湯配伍",
+        "熟地黃當歸黃芪",
+        "脾腎陽虛傳變",
+        "中醫腎病循證",
+        "證候橫向統計綜述"
+      ],
+      "paper_title": "基於中醫證候演化網路與計量學的虛勞—累及腎類1427個證候辨治規律橫向統計綜述",
+      "summary": "本研究構建虛勞累及腎證候演化網路，對1427例證候記錄進行多維正交分組與計量學分析。結果顯示：核心症狀以神疲乏力少氣懶言（11.2%）、腰膝痠軟冷痛（7.4%）為主，呈現腎精虧虛、氣血兩虛的基本病機；高頻方劑獨活寄生湯（26.1%）、蠲痺湯（9.7%）、黃芪桂枝五物湯與右歸丸（各7.3%）體現補腎填精、益氣養血、溫陽通痺的治法格局；熟地黃（54.7%）、當歸（52.7%）、黃芪（41.6%）、杜仲（39.5%）構成核心藥對網路。傳變靶點集中於脾腎陽虛證（7.4%）、氣陰兩虛證（7.3%）與肝腎陰虛虛風內動證（7.0%），提示虛勞及腎易向脾腎同病、陰陽互損演化。針灸取穴以腎俞、足三里、關元為核心。本資料集為虛勞腎證候的客觀辨識與精準干預提供循證支撐。",
+      "methodology_note": "採用多維正交分組策略，按病證大類×累及臟腑維度切分1427例證候樣本；運用頻次統計、構成比計量與證候演化網路演算法，量化症狀、方劑、藥材、傳變靶點及針灸取穴的分佈規律；透過共現分析與核心節點識別，揭示虛勞及腎的辨治核心路徑與配伍規律。"
+    },
+    "en": {
+      "seo_title": "Kidney-Involved Xu Lao (Consumptive Disease): 1427-Case Cross-Sectional Statistical Review & Formula Compatibility Analysis",
+      "seo_description": "This dataset presents a bibliometric analysis of 1427 Xu Lao (consumptive disease) cases involving the kidney. Core symptoms include fatigue with shortness of breath (11.2%) and sore, cold lumbosacral pain (7.4%). Top formulas are Duhuo Jisheng Decoction (26.1%) and Juanbi Decoction (9.7%). Key herbs: prepared Rehmannia (54.7%), Angelica (52.7%), Astragalus (41.6%). Most frequent transmission target: Spleen-Kidney Yang Deficiency (7.4%). Evidence-based reference for TCM nephropathy syndrome differentiation.",
+      "seo_keywords": [
+        "Xu Lao kidney involvement",
+        "TCM syndrome evolution network",
+        "1427 cases bibliometrics",
+        "Duhuo Jisheng Decoction compatibility",
+        "Rehmannia Angelica Astragalus",
+        "Spleen-Kidney Yang Deficiency transmission",
+        "TCM nephropathy evidence-based",
+        "syndrome cross-sectional statistical review"
+      ],
+      "paper_title": "A Cross-Sectional Statistical Review of Treatment Patterns in 1427 Kidney-Involved Xu Lao (Consumptive Disease) Syndromes Based on TCM Syndrome Evolution Network and Bibliometrics",
+      "summary": "This study constructs a syndrome evolution network for kidney-involved Xu Lao and performs multidimensional orthogonal grouping and bibliometric analysis on 1427 syndrome records. Results show core symptoms dominated by fatigue with shortness of breath (11.2%) and sore, cold lumbosacral pain (7.4%), reflecting kidney essence depletion and qi-blood deficiency. High-frequency formulas—Duhuo Jisheng Decoction (26.1%), Juanbi Decoction (9.7%), Huangqi Guizhi Wuwu Decoction and Yougui Pill (7.3% each)—demonstrate a treatment framework of tonifying kidney essence, boosting qi and blood, and warming yang to unblock bi. Prepared Rehmannia (54.7%), Angelica (52.7%), Astragalus (41.6%), and Eucommia (39.5%) form the core herb-pair network. Transmission targets concentrate on Spleen-Kidney Yang Deficiency (7.4%), Qi-Yin Dual Deficiency (7.3%), and Liver-Kidney Yin Deficiency with Internal Wind (7.0%), indicating progression toward combined spleen-kidney disease and dual yin-yang damage. Acupoints center on Shenshu (BL23), Zusanli (ST36), and Guanyuan (CV4). This dataset provides evidence-based support for objective identification and precise intervention in kidney-involved Xu Lao.",
+      "methodology_note": "A multidimensional orthogonal grouping strategy was applied, stratifying 1427 syndrome samples by disease category × affected zang-fu dimension. Frequency statistics, compositional ratio metrics, and syndrome evolution network algorithms quantified distribution patterns of symptoms, formulas, herbs, transmission targets, and acupuncture points. Co-occurrence analysis and core node identification revealed central diagnostic-treatment pathways and compatibility rules for kidney-involved Xu Lao."
+    },
+    "ja": {
+      "seo_title": "虚労腎累及1427例の証候辨治規律横断統計レビューと配伍分析",
+      "seo_description": "本データセットは虚労腎累及証候1427例の文献計量分析に基づく。核心症状は神疲乏力・少気懶言（11.2%）、腰膝酸軟冷痛（7.4%）が主。高頻度方剤は独活寄生湯（26.1%）、蠲痺湯（9.7%）。核心薬材は熟地黄（54.7%）、当帰（52.7%）、黄耆（41.6%）。伝変標的は脾腎陽虚証（7.4%）が最多。中医腎病証候の客観化と精準用薬に循証根拠を提供する。",
+      "seo_keywords": [
+        "虚労腎累及",
+        "証候演化ネットワーク",
+        "1427例計量学",
+        "独活寄生湯配伍",
+        "熟地黄当帰黄耆",
+        "脾腎陽虚伝変",
+        "中医腎病循証",
+        "証候横断統計レビュー"
+      ],
+      "paper_title": "中医証候演化ネットワークと計量学に基づく虚労—腎累及類1427証候の辨治規律に関する横断統計レビュー",
+      "summary": "本研究は虚労腎累及の証候演化ネットワークを構築し、1427例の証候記録に対して多次元直交グループ化と計量学分析を実施した。結果、核心症状は神疲乏力・少気懶言（11.2%）、腰膝酸軟冷痛（7.4%）が主で、腎精虧虚と気血両虚の基本病機を反映。高頻度方剤は独活寄生湯（26.1%）、蠲痺湯（9.7%）、黄耆桂枝五物湯と右帰丸（各7.3%）で、補腎填精・益気養血・温陽通痺の治法枠組みを示す。熟地黄（54.7%）、当帰（52.7%）、黄耆（41.6%）、杜仲（39.5%）が核心薬対ネットワークを構成。伝変標的は脾腎陽虚証（7.4%）、気陰両虚証（7.3%）、肝腎陰虚・虚風内動証（7.0%）に集中し、脾腎同病・陰陽互損への演化を示唆。鍼灸取穴は腎兪、足三里、関元が核心。本データセットは虚労腎証候の客観的識別と精準介入に循証支援を提供する。",
+      "methodology_note": "多次元直交グループ化戦略を採用し、病証大類×累及臓腑次元で1427例の証候サンプルを層別。頻度統計、構成比計量、証候演化ネットワークアルゴリズムにより、症状・方剤・薬材・伝変標的・鍼灸取穴の分布規律を定量化。共起分析と核心ノード識別により、虚労腎累及の辨治核心経路と配伍規律を解明した。"
+    },
+    "fr": {
+      "seo_title": "Xu Lao (Maladie Consomptive) avec Atteinte Rénale : Revue Statistique Transversale de 1427 Cas et Analyse de Compatibilité des Formules",
+      "seo_description": "Cet ensemble de données présente une analyse bibliométrique de 1427 cas de Xu Lao (maladie consomptive) avec atteinte rénale. Symptômes clés : fatigue avec essoufflement (11,2 %) et douleurs lombaires froides (7,4 %). Formules principales : Décoction de Duhuo Jisheng (26,1 %) et Décoction de Juanbi (9,7 %). Plantes clés : Rehmannia préparée (54,7 %), Angelica (52,7 %), Astragalus (41,6 %). Cible de transmission fréquente : Déficit de Yang de la Rate-Rein (7,4 %). Référence fondée sur les preuves pour la différenciation des syndromes de néphropathie en MTC.",
+      "seo_keywords": [
+        "Xu Lao atteinte rénale",
+        "réseau d'évolution des syndromes MTC",
+        "1427 cas bibliométrie",
+        "compatibilité Duhuo Jisheng",
+        "Rehmannia Angelica Astragalus",
+        "transmission Déficit Yang Rate-Rein",
+        "néphropathie MTC fondée sur preuves",
+        "revue statistique transversale syndromes"
+      ],
+      "paper_title": "Revue Statistique Transversale des Schémas Thérapeutiques de 1427 Syndromes de Xu Lao (Maladie Consomptive) avec Atteinte Rénale Basée sur le Réseau d'Évolution des Syndromes et la Bibliométrie de la MTC",
+      "summary": "Cette étude construit un réseau d'évolution des syndromes pour le Xu Lao avec atteinte rénale et réalise un groupement orthogonal multidimensionnel et une analyse bibliométrique sur 1427 enregistrements. Les résultats montrent des symptômes clés dominés par la fatigue avec essoufflement (11,2 %) et les douleurs lombaires froides (7,4 %), reflétant l'épuisement de l'essence rénale et le déficit de qi-sang. Les formules à haute fréquence—Décoction de Duhuo Jisheng (26,1 %), Décoction de Juanbi (9,7 %), Décoction de Huangqi Guizhi Wuwu et Pilule de Yougui (7,3 % chacune)—démontrent un cadre thérapeutique de tonification de l'essence rénale, de renforcement du qi-sang et de réchauffement du yang pour débloquer le bi. Rehmannia préparée (54,7 %), Angelica (52,7 %), Astragalus (41,6 %) et Eucommia (39,5 %) forment le réseau central de paires de plantes. Les cibles de transmission se concentrent sur le Déficit de Yang de la Rate-Rein (7,4 %), le Déficit Qi-Yin (7,3 %) et le Déficit de Yin Foie-Rein avec Vent Interne (7,0 %), indiquant une progression vers une maladie combinée rate-rein et des dommages yin-yang mutuels. Les points d'acupuncture se centrent sur Shenshu (V23), Zusanli (E36) et Guanyuan (VC4). Cet ensemble fournit un soutien fondé sur les preuves pour l'identification objective et l'intervention précise du Xu Lao rénal.",
+      "methodology_note": "Une stratégie de groupement orthogonal multidimensionnel a été appliquée, stratifiant 1427 échantillons de syndromes par catégorie de maladie × dimension zang-fu atteinte. Les statistiques de fréquence, les métriques de ratio compositionnel et les algorithmes de réseau d'évolution des syndromes ont quantifié les distributions des symptômes, formules, plantes, cibles de transmission et points d'acupuncture. L'analyse de co-occurrence et l'identification des nœuds centraux ont révélé les voies diagnostiques-thérapeutiques et les règles de compatibilité du Xu Lao rénal."
+    },
+    "es": {
+      "seo_title": "Xu Lao (Enfermedad Consuntiva) con Afectación Renal: Revisión Estadística Transversal de 1427 Casos y Análisis de Compatibilidad de Fórmulas",
+      "seo_description": "Este conjunto de datos presenta un análisis bibliométrico de 1427 casos de Xu Lao (enfermedad consuntiva) con afectación renal. Síntomas clave: fatiga con disnea (11,2 %) y dolor lumbar frío (7,4 %). Fórmulas principales: Decocción de Duhuo Jisheng (26,1 %) y Decocción de Juanbi (9,7 %). Hierbas clave: Rehmannia preparada (54,7 %), Angelica (52,7 %), Astragalus (41,6 %). Blanco de transmisión frecuente: Deficiencia de Yang de Bazo-Riñón (7,4 %). Referencia basada en evidencia para la diferenciación de síndromes de nefropatía en MTC.",
+      "seo_keywords": [
+        "Xu Lao afectación renal",
+        "red de evolución de síndromes MTC",
+        "1427 casos bibliometría",
+        "compatibilidad Duhuo Jisheng",
+        "Rehmannia Angelica Astragalus",
+        "transmisión Deficiencia Yang Bazo-Riñón",
+        "nefropatía MTC basada en evidencia",
+        "revisión estadística transversal síndromes"
+      ],
+      "paper_title": "Revisión Estadística Transversal de los Patrones Terapéuticos en 1427 Síndromes de Xu Lao (Enfermedad Consuntiva) con Afectación Renal Basada en la Red de Evolución de Síndromes y la Bibliometría de la MTC",
+      "summary": "Este estudio construye una red de evolución de síndromes para el Xu Lao con afectación renal y realiza agrupación ortogonal multidimensional y análisis bibliométrico sobre 1427 registros. Los resultados muestran síntomas clave dominados por fatiga con disnea (11,2 %) y dolor lumbar frío (7,4 %), reflejando el agotamiento de la esencia renal y la deficiencia de qi-sangre. Las fórmulas de alta frecuencia—Decocción de Duhuo Jisheng (26,1 %), Decocción de Juanbi (9,7 %), Decocción de Huangqi Guizhi Wuwu y Píldora de Yougui (7,3 % cada una)—demuestran un marco terapéutico de tonificación de la esencia renal, reforzamiento de qi-sangre y calentamiento del yang para desbloquear el bi. Rehmannia preparada (54,7 %), Angelica (52,7 %), Astragalus (41,6 %) y Eucommia (39,5 %) forman la red central de pares de hierbas. Los blancos de transmisión se concentran en la Deficiencia de Yang de Bazo-Riñón (7,4 %), la Deficiencia Qi-Yin (7,3 %) y la Deficiencia de Yin Hígado-Riñón con Viento Interno (7,0 %), indicando progresión hacia enfermedad combinada bazo-riñón y daño mutuo yin-yang. Los puntos de acupuntura se centran en Shenshu (V23), Zusanli (E36) y Guanyuan (DM4). Este conjunto proporciona apoyo basado en evidencia para la identificación objetiva y la intervención precisa del Xu Lao renal.",
+      "methodology_note": "Se aplicó una estrategia de agrupación ortogonal multidimensional, estratificando 1427 muestras de síndromes por categoría de enfermedad × dimensión de zang-fu afectada. Las estadísticas de frecuencia, las métricas de proporción composicional y los algoritmos de red de evolución de síndromes cuantificaron las distribuciones de síntomas, fórmulas, hierbas, blancos de transmisión y puntos de acupuntura. El análisis de coocurrencia y la identificación de nodos centrales revelaron las vías diagnóstico-terapéuticas y las reglas de compatibilidad del Xu Lao renal."
+    }
+  }
+}
